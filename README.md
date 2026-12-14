@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Ayush Singh 👋
 
-<!--
-**ayush-singh-pm/ayush-singh-pm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring AI Product Manager** · Prayagraj, India · Open to remote roles
 
-Here are some ideas to get you started:
+I bring 4+ years of hands-on experience with customers and businesses across **client servicing (IndiaMART)**, **sales (Bajaj Allianz)** and **product marketing (Laundry Wheelz)**. Now I'm using that experience to build AI products that solve real problems for real users.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 B.Tech in Computer Science, Lovely Professional University
+- 📘 Airtribe Product Management Program
+- 🎯 Interested in: Voice AI, AI agents, AI for Bharat, consumer and B2B AI products
+
+---
+
+## 🚀 AI PM Projects
+
+Each project follows a full product cycle: **Problem → User Research → PRD → Wireframes → AI Prototype → Metrics & Evaluation → Launch Plan**
+
+| Project | What it solves | Status |
+|---|---|---|
+| **🎤 AI Mock Interview Coach** · *B2C · Voice AI* | Job seekers rarely get honest, on-demand interview practice. A voice coach that asks real interview questions, scores answers and gives clear feedback. | 🛠️ In progress |
+| **🤖 AI Sales Agent for Small Businesses** · *B2B · AI Agents* | Small businesses miss leads because they can't reply to every customer fast. An AI agent that answers queries, shares prices, captures leads and books appointments. | 📅 Planned |
+| **🌾 Kisan Saathi** · *Bharat · Hindi Voice AI* | Farmers struggle to get reliable mandi prices, weather and crop advice in their own language. A Hindi voice assistant built for Bharat users. | 📅 Planned |
+| **🧠 Jarvis: Personal AI Assistant** · *Flagship* | A personal assistant that controls my laptop by voice, built and documented as a product, with clear prioritization and trade-offs for low-spec hardware. | 📅 Planned |
+
+---
+
+## 🧰 Toolkit
+
+**Product:** PRDs · User Research · Personas · Prioritization (RICE, MoSCoW) · Metrics & KPIs · Go-to-Market
+**AI:** Prompt Design · LLM Evaluation · Voice AI (Speech-to-Text / Text-to-Speech) · AI Agents · Gemini / Groq APIs
+**Build & Design:** Python · Streamlit · Figma · Excalidraw · Git & GitHub
+
+---
+
+## 📫 Connect with me
+
+- LinkedIn: https://www.linkedin.com/in/ayush-singh789?utm_source=share_via&utm_content=profile&utm_medium=member_ios
+- Email: ayush.singh01577@gmail.com
