@@ -18,7 +18,7 @@ Each project follows a full product cycle: **Problem → User Research → PRD �
 |---|---|---|
 | **[🎤 AI Mock Interview Coach](https://github.com/ayush-singh-pm/ai-mock-interview-coach)** · *B2C · Voice AI* | Job seekers rarely get honest, on-demand interview practice. A voice coach that asks real interview questions, scores answers and gives clear feedback. | ✅ **[Live demo](https://ayush-ai-interview-coach.streamlit.app/)** |
 | **🤖 AI Sales Agent for Small Businesses** · *B2B · AI Agents* | Small businesses miss leads because they can't reply to every customer fast. An AI agent that answers queries, shares prices, captures leads and books appointments. | 📅 Planned |
-| **🌾 Kisan Saathi** · *Bharat · Hindi Voice AI* | Farmers struggle to get reliable mandi prices, weather and crop advice in their own language. A Hindi voice assistant built for Bharat users. | 📅 Planned |
+| **[🌾 Kisan Saathi](https://github.com/ayush-singh-pm/kisan-saathi)** · *Bharat · Hindi Voice AI* | Small farmers get weather, prices and crop advice by asking other people. A Hindi voice assistant that answers from real local weather and official mandi prices, with one clear action. | ✅ **[Live demo](https://ayush-kisan-saathi.streamlit.app/)** |
 | **🧠 Jarvis: Personal AI Assistant** · *Flagship* | A personal assistant that controls my laptop by voice, built and documented as a product, with clear prioritization and trade-offs for low-spec hardware. | 📅 Planned |
 
 ---
